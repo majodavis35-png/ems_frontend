@@ -1,0 +1,51 @@
+/* Profile.css */
+
+/* Full-page center alignment */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #89f7fe, #66a6ff);
+}
+
+/* Profile card styling */
+.profile-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 350px;
+}
+
+/* Username text */
+.username {
+  font-style: italic;
+  color: gray;
+}
+
+/* Profile details text */
+.profile-details {
+  margin-top: 15px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Button styling */
+.change-password-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  border: none;
+  color: white;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.change-password-btn:hover {
+  background-color: #0056b3;
+}
+
+

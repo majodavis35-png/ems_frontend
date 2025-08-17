@@ -1,0 +1,134 @@
+/* Container */
+.form-builder {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Title */
+.form-builder h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+/* Controls */
+.fb-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.fb-controls input,
+.fb-controls textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.fb-controls input:focus,
+.fb-controls textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.2);
+  outline: none;
+}
+
+.fb-controls .btn.secondary {
+  background: #f8f9fa;
+  color: #333;
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.fb-controls .btn.secondary:hover {
+  background: #e9ecef;
+}
+
+/* Fields list */
+.fields-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fields-list--dragging {
+  background: #f0f8ff;
+  border: 2px dashed #007bff;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* Each field card */
+.field-card {
+  background: #f9fafb;
+  border: 1px solid #e1e4e8;
+  padding: 16px;
+  border-radius: 8px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.field-card:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+/* Field row */
+.field-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.field-row input[type="text"],
+.field-row select {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.field-required {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Actions */
+.fb-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.fb-actions .btn {
+  background: #007bff;
+  color: #fff;
+  padding: 12px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.fb-actions .btn:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}

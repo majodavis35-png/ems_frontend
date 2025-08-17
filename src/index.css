@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+nav {
+  background-color: #333;
+  padding: 10px;
+}
+nav a {
+  color: #fff;
+  margin-right: 10px;
+  text-decoration: none;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.container {
+  padding: 20px;
+}
+input, select, textarea, button {
+  display: block;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+.home-container {
+  background-image: url('/src/assets/bg.png');
+  background-size: cover;
+  background-position: center;
+  height: calc(100vh - 50px); /* adjust for navbar */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent dark overlay */
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+}
+
+.company-name {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
